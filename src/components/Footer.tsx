@@ -50,7 +50,7 @@ export default function Footer() {
                 </a>
 
                 <a
-                  href="https://www.tiktok.com/@haven.saigon"
+                  href="https://www.tiktok.com/@haven_saigon"
                   aria-label="TikTok"
                   target="_blank"
                   rel="noopener noreferrer"
