@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import { Users, Maximize2 } from "lucide-react";
+import { ArrowLeft, Users, Maximize2 } from "lucide-react";
 
 import Container from "@/components/Container";
 import ButtonLink from "@/components/ButtonLink";
@@ -58,7 +58,23 @@ export default async function RoomPage({ params }: RoomPageProps) {
 
         <div className="absolute inset-0 bg-black/35" />
 
-        <Container className="relative flex h-full items-end">
+        <Container className="relative flex h-full flex-col justify-between">
+          {/* BACK TO ROOMS */}
+          <div className="pt-6 sm:pt-8 md:pt-10">
+            <Link
+              href="/rooms"
+              className="group inline-flex items-center gap-2 py-2 text-sm text-white transition-opacity hover:opacity-70"
+            >
+              <ArrowLeft
+                size={18}
+                aria-hidden="true"
+                className="transition-transform group-hover:-translate-x-1 motion-reduce:transform-none"
+              />
+              All Rooms
+            </Link>
+          </div>
+
+          {/* ROOM TITLE */}
           <div className="pb-8 text-white sm:pb-10 md:pb-14">
             <p className="text-sm uppercase tracking-[0.18em] text-white/80">
               {room.roomType}
