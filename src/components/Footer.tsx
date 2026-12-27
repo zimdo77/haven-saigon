@@ -138,7 +138,9 @@ export default function Footer() {
                     +84 329 220 226
                   </a>
 
-                  <p className="mt-1 text-xs text-white/60">Also available on WhatsApp & Zalo</p>
+                  <p className="mt-1 text-xs text-white/60">
+                    Also available on WhatsApp & Zalo
+                  </p>
                 </div>
               </div>
 
@@ -159,6 +161,8 @@ export default function Footer() {
         {/* Copyright */}
         <div className="mt-10 border-t border-border/50 pt-6 text-center text-sm text-cream sm:text-left">
           © 2026 HAVEN Saigon. All rights reserved.
+          <br />
+          Operated by MINZI COMPANY LIMITED.
         </div>
       </div>
     </footer>
